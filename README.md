@@ -9,7 +9,7 @@ Static HTML/CSS site. There is no build step to run on the server.
 - insights-special-situations-financing.html: Special situations article
 - companies/*.html: one page for each of the eight portfolio companies
 - css/style.css: all styles
-- images/hero-nyc.jpg: skyline photo (replace with a licensed, full-size photo of the same name)
+- images/hero-nyc.jpg: skyline photo, shown tinted green by the stylesheet (replace with a licensed, full-size photo of the same name)
 - sitemap.xml, robots.txt
 
 ## Upload to DreamHost
