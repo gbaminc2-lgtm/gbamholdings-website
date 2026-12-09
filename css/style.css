@@ -287,3 +287,19 @@ footer .ext-list b,.ext-grid b{font-weight:600;color:var(--brass-lite);min-width
 .ext-grid{display:grid;grid-template-columns:1fr;gap:2px;font-size:17px}
 .ext-grid b{color:var(--brass)}
 .ext-grid a:hover{color:var(--engrave)}
+
+/* GP sponsorship section */
+section.gp{background:var(--paper)}
+.gp-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,80px);align-items:end;padding-bottom:40px;margin-bottom:8px;border-bottom:2px solid var(--ink)}
+.gp-head h2{margin:0;font-size:clamp(34px,4vw,54px)}
+.gp-head .lead{margin:0}
+.gp-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(40px,6vw,96px);padding-top:44px}
+.gp-grid h3{font-size:24px;margin-bottom:18px}
+.gp-seek{background:var(--paper-2);border-top:3px solid var(--brass);padding:34px 34px 38px}
+.seek{padding:18px 0;border-bottom:1px solid var(--rule)}
+.seek:first-of-type{padding-top:4px}
+.seek h4{font-family:var(--serif);font-weight:400;font-size:20px;margin-bottom:6px;color:var(--ink)}
+.seek p{font-size:16.5px;color:var(--body);margin:0}
+.gp-seek .btn{margin-top:28px}
+.gp-note{margin-top:36px;max-width:900px}
+@media (max-width:900px){.gp-head,.gp-grid{grid-template-columns:1fr}.gp-head{align-items:start}.gp-seek{padding:26px 22px 30px}}
